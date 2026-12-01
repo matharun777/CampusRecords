@@ -1,0 +1,19 @@
+# CODE | Title | prerequisites (comma separated)
+# B.Tech CSE, semesters 1 to 4
+23MAT107 | Calculus |
+23CSE101 | Computational Problem Solving |
+23EEE104 | Introduction to Electrical Engineering |
+23ECE102 | Digital Electronics |
+23MAT116 | Discrete Mathematics | 23MAT107
+23CSE111 | Object Oriented Programming | 23CSE101
+23CSE113 | User Interface Design | 23CSE101
+23MAT117 | Linear Algebra | 23MAT107
+23CSE201 | Procedural Programming using C | 23CSE101
+23CSE202 | Database Management Systems | 23CSE111, 23MAT116
+23CSE203 | Data Structures and Algorithms | 23CSE201, 23CSE111
+23MAT206 | Optimization Techniques | 23MAT117
+23MAT216 | Probability and Random Processes | 23MAT116, 23MAT107
+23CSE211 | Design and Analysis of Algorithms | 23CSE203, 23MAT116
+23CSE212 | Principles of Functional Languages | 23CSE111
+23CSE213 | Computer Organization and Architecture | 23ECE102
+23CSE214 | Operating Systems | 23CSE201, 23CSE213

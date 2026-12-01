@@ -1,0 +1,9 @@
+campus
+campus.exe
+test_runner
+test_runner.exe
+tr_asan
+*.o
+data/students.dat
+data/export.csv
+.vscode/
